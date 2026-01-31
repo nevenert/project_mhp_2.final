@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КОМПАС-3D - Обучающий портал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="kompos 3D.png" alt="КОМПАС-3D Logo" class="logo-img">
+                    <span class="logo-text">КОМПАС-3D</span>
+                </div>
+                <nav class="nav">
+                    <a href="#" class="nav-link active">Главная</a>
+                    <a href="#learning-types" class="nav-link">Обучение</a>
+                    <a href="#about" class="nav-link">О программе</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Первые шаги в<br><span class="highlight">КОМПАС-3D</span></h1>
+                    <p class="hero-subtitle">Освойте профессиональное 3D-проектирование с нуля до эксперта</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Тестовых заданий</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">7</div>
+                            <div class="stat-label">Видео-уроков</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label">Практики</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="kompos3D111.png" alt="КОМПАС-3D Interface">
+                </div>
+            </div>
+        </section>
+
+        <section class="learning-types" id="learning-types">
+            <div class="container">
+                <h2 class="section-title">Начните обучение и проверьте знания</h2>
+                <p class="section-subtitle">Смотрите видео-уроки и проходите тесты, чтобы попасть в топ-10</p>
+                
+                <div class="learning-buttons-container">
+                    <a href="video-courses.html" class="learning-btn-large video-btn-large">
+                        <div class="btn-icon">🎥</div>
+                        <div class="btn-content">
+                            <h3>Смотреть видео-уроки</h3>
+                            <p>7 практических видео-уроков</p>
+                        </div>
+                    </a>
+
+                    <a href="testing.html" class="learning-btn-large tests-btn-large">
+                        <div class="btn-icon">📝</div>
+                        <div class="btn-content">
+                            <h3>Пройти тестирование</h3>
+                            <p>Более 100 вопросов по курсу</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="leaderboard-section" id="leaderboard">
+            <div class="container">
+                <h2 class="section-title">Таблица лидеров</h2>
+                <div class="leaderboard-container">
+                    <div class="leaderboard-header">
+                        <span class="rank">Место</span>
+                        <span class="name">Имя</span>
+                        <span class="score">Баллы</span>
+                    </div>
+                    <div id="leaderboard-list" class="leaderboard-list">
+                    </div>
+                    <div id="current-user-rank" class="current-user-rank">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="about">
+            <div class="container">
+                <h2 class="section-title">Почему КОМПАС-3D?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Российская разработка</h4>
+                        <p>Программа создана с учетом российских стандартов проектирования</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Простота освоения</h4>
+                        <p>Интуитивный интерфейс позволяет быстро начать работу</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔧</div>
+                        <h4>Мощный функционал</h4>
+                        <p>Всё необходимое для машиностроительного проектирования</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💼</div>
+                        <h4>Отраслевые решения</h4>
+                        <p>Специализированные модули для разных отраслей</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Обучающий портал КОМПАС-3D. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <div id="registration-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Добро пожаловать!</h2>
+            <p>Пожалуйста, введите ваше имя для участия в таблице лидеров</p>
+            <br>
+            <input type="text" id="user-name-input" placeholder="Ваше имя" maxlength="20">
+            <button id="save-name-btn" class="modal-btn">Начать обучение</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

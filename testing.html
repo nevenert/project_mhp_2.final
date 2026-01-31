@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестирование - КОМПАС-3D</title>
+    <link rel="stylesheet" href="testing.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="kompos 3D.png" alt="КОМПАС-3D Logo" class="logo-img">
+                    <span class="logo-text">КОМПАС-3D</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="video-courses.html" class="nav-link">Видео-курсы</a>
+                    <a href="#" class="nav-link active">Тестирование</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div id="test-screen" class="test-container">
+                <div class="question-header">
+                    <span id="question-number">Вопрос 1 из 100</span>
+                    <span id="score-display">Баллы: 0</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar-fill"></div>
+                </div>
+                <div id="question-box">
+                    <div id="question-text" class="question-text">Загрузка вопроса...</div>
+                    <div id="options-grid" class="options-grid">
+                    </div>
+                </div>
+                <div class="test-footer">
+                    <button id="exit-btn" class="next-btn secondary">Завершить досрочно</button>
+                    <button id="next-btn" class="next-btn" disabled>Далее</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="test-container result-container">
+                <h2>Тестирование завершено!</h2>
+                <p>Ваш итоговый результат:</p>
+                <div id="final-score" class="result-score">0</div>
+                <p id="result-message">Отличный результат! Вы хорошо освоили материал.</p>
+                <br>
+                <div class="banner-buttons">
+                    <a href="index.html" class="next-btn">Таблица лидеров</a>
+                    <a href="testing.html" class="next-btn result-retry">Пройти еще раз</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="questions.js"></script>
+    <script src="testing.js"></script>
+</body>
+</html>
